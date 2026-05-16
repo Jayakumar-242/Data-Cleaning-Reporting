@@ -1,0 +1,15 @@
+{
+    "cleaned_file": "outputs\\cleaned_data.xlsx",
+    "summary_file": "outputs\\summary_report.xlsx",
+    "charts": {
+        "distribution": "outputs\\charts\\distribution_sales.png",
+        "correlation": "outputs\\charts\\correlation_heatmap.png",
+        "category": "outputs\\charts\\category_transaction_id.png"
+    },
+    "powerbi_exports": {
+        "csv": "outputs\\powerbi_exports\\powerbi_export.csv",
+        "xlsx": "outputs\\powerbi_exports\\powerbi_export.xlsx"
+    },
+    "row_count": 10,
+    "column_count": 9
+}

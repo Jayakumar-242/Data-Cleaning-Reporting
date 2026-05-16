@@ -1,0 +1,11 @@
+Transaction ID,Date,Region,Product,Sales,Cost,Customer Satisfaction
+TXN001,2026-05-01,North,Widget A,1200,780,8
+TXN002,2026-05-02,South,Widget B,950,610,7
+TXN003,2026-05-03,East,Widget B,NA,590,9
+TXN004,2026-05-04,West,Widget C,1300,820,8
+TXN005,2026-05-05,North,Widget A,1450,900,
+TXN006,2026-05-06,South,Widget C,980,620,6
+TXN007,2026-05-06,South,Widget C,980,620,6
+TXN008,2026-05-07,East,Widget A,1150,700,8
+TXN009,2026-05-08,West,Widget B,870,,7
+TXN010,2026-05-09,North,Widget C,1420,910,9
